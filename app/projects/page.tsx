@@ -11,7 +11,7 @@ export default function ProjectsPage() {
     <>
       <section className="bg-[#0A0E17] pt-32 pb-16 sm:pt-40 sm:pb-20">
         <div className="mx-auto max-w-7xl px-6">
-          <SectionHeading label="Project Portfolio" title="Deployed Across North America" description="A selection of engagements demonstrating our operational range — from 10 MW hydro-cooling O&M to 205 MW technical support." align="left" />
+          <SectionHeading label="Project Portfolio" title="Deployed Across North America" description="A selection of engagements demonstrating our operational range — from 20 MW hydro-cooling O&M to 200 MW technical support." align="left" />
         </div>
       </section>
       <section className="bg-[#0A0E17] pb-24">

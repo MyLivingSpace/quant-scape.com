@@ -47,8 +47,8 @@ export default function AboutPage() {
           <div className="relative border-l border-gray-800 pl-8 space-y-12">
             {[
               { date: "Q1 2024", title: "Company Founded", text: "QuantScape LLC established to address the growing demand for specialized hydro-cooling O&M services in North America." },
-              { date: "2024", title: "Multi-State Operations", text: "Expanded to active deployments across Oklahoma, Kentucky, and Alabama, supporting hydro-cooling containers up to 180 MW." },
-              { date: "2025", title: "205 MW Technical Support", text: "Delivered technical support for a 205 MW DCRACK deployment in Texas — our largest single-site engagement to date." },
+              { date: "2024", title: "Multi-State Operations", text: "Expanded to active deployments across Oklahoma, Kentucky, and Alabama, supporting hydro-cooling containers up to 200 MW." },
+              { date: "2025", title: "200 MW Technical Support", text: "Delivered technical support for a 200 MW DCRACK deployment in Texas — our largest single-site engagement to date." },
               { date: "2026", title: "Continued Growth", text: "Active operations in 8+ states with ongoing engagements in Kentucky and Alabama. Expanding service capabilities and team." },
             ].map((item) => (
               <div key={item.date}>
