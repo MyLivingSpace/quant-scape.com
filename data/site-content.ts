@@ -261,7 +261,7 @@ export const projects: Project[] = [
     capacity: "30 MW",
     services: ["Technical Support", "Operations & Maintenance"],
     timeline: "Mar 2024 – Present",
-    status: "ongoing",
+    status: "completed",
   },
   {
     id: "alabama-hydro",
@@ -272,7 +272,7 @@ export const projects: Project[] = [
     capacity: "20 MW",
     services: ["Technical Support", "Operations & Maintenance"],
     timeline: "Nov 2024 – Present",
-    status: "ongoing",
+    status: "completed",
   },
   {
     id: "texas-dcrack",
